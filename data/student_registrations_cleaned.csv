@@ -1,0 +1,101 @@
+"student_id","age","gender","course","grade","study_hours","enrol_date","attendance_rate","assignments_submitted","satisfaction_level"
+"S001",21,"female","artificial intelligence",71,6,2023-11-24,85,3,NA
+"S005",19,"male","cybersecurity",40,7,2023-05-06,79,0,1
+"S006",19,"female","cybersecurity",73,8,2023-04-25,NA,2,1
+"S007",18,"female","artificial intelligence",60,11,2023-03-13,85,5,3
+"S008",25,"female","artificial intelligence",83,11,2023-02-22,80,10,3
+"S009",23,"male","data science",58,10,2023-12-13,78,2,4
+"S010",24,"female","cybersecurity",68,9,2023-10-07,86,3,4
+"S011",18,"female","maths",78,14,2023-02-14,NA,1,3
+"S013",25,"male","data science",52,13,2023-08-05,58,1,NA
+"S014",19,"male","cybersecurity",65,8,2023-01-17,96,10,3
+"S015",19,NA,"cybersecurity",63,11,2023-01-16,97,3,3
+"S016",19,"male","maths",60,14,2023-02-17,64,3,2
+"S017",20,"female","artificial intelligence",96,2,2023-04-22,82,2,4
+"S018",22,"male","artificial intelligence",76,8,2023-04-30,81,1,4
+"S019",21,"female","data science",51,12,2023-09-16,71,1,2
+"S020",20,NA,"artificial intelligence",84,14,2023-11-05,77,1,1
+"S022",19,"male","cybersecurity",85,10,2023-10-15,NA,4,4
+"S023",20,"female","cybersecurity",47,15,2023-04-12,94,2,3
+"S024",21,"male","maths",63,14,2023-11-29,98,0,NA
+"S025",22,"male","maths",89,7,2023-12-26,92,NA,2
+"S026",25,"male","data science",59,10,2023-10-07,74,5,3
+"S027",19,"female","maths",77,NA,2023-08-03,80,10,5
+"S028",22,"female","artificial intelligence",82,15,2023-04-23,90,NA,3
+"S029",23,"male","maths",56,13,2023-08-18,73,1,4
+"S030",18,"male","data science",69,10,2023-10-29,92,2,3
+"S031",23,NA,"data science",21,11,2023-05-23,83,4,3
+"S032",19,"male","data science",55,4,2023-01-04,81,3,NA
+"S033",18,"male","maths",66,13,2023-03-23,92,1,3
+"S036",25,"male","artificial intelligence",49,10,2023-06-24,97,1,2
+"S037",20,"female","maths",63,10,2023-05-23,74,2,1
+"S038",18,"male","cybersecurity",72,9,2023-03-21,91,3,4
+"S039",24,"male","maths",92,7,2023-04-21,91,3,3
+"S040",21,"male","data science",48,8,2023-06-22,82,0,5
+"S041",19,"female","maths",87,5,2023-02-22,88,5,3
+"S042",22,"female","maths",70,13,2023-02-17,72,1,NA
+"S043",18,"female","cybersecurity",55,3,2023-07-14,94,0,2
+"S045",20,"male","data science",73,5,2023-07-03,80,NA,4
+"S046",23,"female","maths",61,14,2023-06-26,95,5,4
+"S047",20,"male","artificial intelligence",71,7,2023-11-06,78,4,5
+"S048",22,"male","data science",64,12,2023-05-16,71,3,4
+"S049",22,"male","data science",72,8,2023-01-23,69,3,4
+"S050",19,"female","data science",80,15,2023-08-24,91,0,2
+"S052",24,"male","maths",51,13,2023-03-05,NA,2,5
+"S055",23,"female","artificial intelligence",68,12,2023-10-10,87,2,3
+"S057",18,"female","maths",74,6,2023-11-18,80,1,2
+"S058",19,"female","maths",61,6,2023-11-13,89,3,4
+"S059",18,NA,"cybersecurity",67,10,2023-07-05,85,0,3
+"S060",20,"male","data science",63,9,2023-10-23,96,5,2
+"S061",21,"male","maths",61,4,2023-04-09,86,2,3
+"S062",20,"male","data science",83,12,2023-12-27,87,2,1
+"S063",25,NA,"artificial intelligence",75,6,2023-02-05,81,3,4
+"S064",21,"female","data science",60,7,2023-01-24,84,4,3
+"S065",20,"male","data science",83,10,NA,88,1,4
+"S067",19,"female","cybersecurity",82,10,2023-05-29,72,3,3
+"S068",25,"female","artificial intelligence",79,16,2023-02-10,92,1,1
+"S069",18,"female","data science",58,9,2023-04-30,87,5,1
+"S071",24,"male","data science",81,11,2023-07-14,85,3,3
+"S072",19,"female","artificial intelligence",79,8,2023-05-23,88,5,4
+"S073",18,NA,"cybersecurity",70,10,2023-08-21,80,5,3
+"S074",25,"female","artificial intelligence",72,11,2023-11-22,77,3,4
+"S075",24,"male","data science",89,10,NA,87,4,5
+"S076",24,"male","maths",61,10,2023-03-25,75,3,4
+"S077",24,"male","maths",78,11,2023-07-09,89,3,1
+"S078",18,"female","cybersecurity",0,15,2023-07-01,68,3,3
+"S079",21,"female","maths",67,9,2023-04-18,95,4,2
+"S080",19,"male","cybersecurity",86,10,2023-12-10,90,1,2
+"S081",25,"female","artificial intelligence",82,13,2023-05-17,88,5,NA
+"S083",20,"male","maths",90,9,2023-12-16,NA,0,3
+"S084",18,"female","maths",70,13,2023-11-28,NA,4,4
+"S085",20,"female","artificial intelligence",80,7,2023-02-06,67,0,4
+"S086",20,"male","data science",65,9,2023-11-08,72,1,4
+"S087",24,"male","data science",75,8,2023-11-22,79,3,1
+"S088",23,"female","maths",68,12,2023-03-29,85,1,3
+"S089",25,"male","maths",71,14,2023-10-01,90,4,3
+"S090",22,"male","maths",79,11,2023-05-06,78,4,1
+"S091",19,"female","cybersecurity",58,10,2023-03-25,87,2,3
+"S093",24,"female","data science",55,8,2023-07-14,79,1,1
+"S094",23,"male","data science",52,6,2023-05-19,71,3,3
+"S095",24,"male","maths",87,3,2023-11-24,76,NA,2
+"S096",22,"male","cybersecurity",82,9,2023-12-19,71,3,4
+"S097",22,"male","cybersecurity",79,9,2023-10-13,75,1,4
+"S098",21,"male","cybersecurity",79,17,2023-04-23,96,3,5
+"S099",18,"female","data science",70,15,2023-12-17,76,2,2
+"S101",18,"female","cybersecurity",71,16,2023-01-29,90,0,2
+"S102",23,"female","data science",60,14,2023-04-28,87,4,4
+"S103",20,"male","artificial intelligence",85,4,NA,76,2,4
+"S104",22,"female","data science",68,13,2023-06-11,92,NA,1
+"S106",20,"male","maths",65,9,NA,86,3,1
+"S107",21,NA,"cybersecurity",76,6,2023-02-03,NA,10,3
+"S108",24,"female","artificial intelligence",62,12,2023-04-19,84,0,4
+"S109",20,"female","artificial intelligence",58,4,2023-10-18,96,10,5
+"S110",18,"female","cybersecurity",74,10,2023-06-11,78,3,4
+"S111",20,"male","data science",74,8,2023-04-19,85,0,5
+"S112",19,"female","maths",62,6,2023-12-02,NA,1,3
+"S114",25,"female","artificial intelligence",73,NA,2023-07-22,NA,0,1
+"S115",23,"male","artificial intelligence",48,11,2023-11-26,92,3,5
+"S116",25,"male","artificial intelligence",49,13,2023-08-23,79,1,3
+"S117",25,"male","cybersecurity",59,10,2023-03-15,91,3,5
+"S118",19,"male","maths",67,11,2023-05-16,95,0,3
+"S120",22,"male","cybersecurity",92,NA,2023-05-07,69,NA,3

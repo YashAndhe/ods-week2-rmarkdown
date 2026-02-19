@@ -1,0 +1,191 @@
+---
+title: "Week 2 – Wrangling & Descriptive Stats"
+author: "Yash Andhe"
+format: html
+execute:
+  echo: true
+  warning: false
+  message: false
+---
+
+## Test Chunk
+
+```{r}
+print("Execution is working")
+```
+
+---
+
+## Part C — Load Dataset
+
+```{r}
+data <- read.csv("../data/student_registrations.csv",
+                 stringsAsFactors = FALSE)
+
+# Convert numeric columns safely
+data$age <- suppressWarnings(as.numeric(data$age))
+data$grade <- suppressWarnings(as.numeric(data$grade))
+data$study_hours <- suppressWarnings(as.numeric(data$study_hours))
+data$attendance_rate <- suppressWarnings(as.numeric(data$attendance_rate))
+data$assignments_submitted <- suppressWarnings(as.numeric(data$assignments_submitted))
+data$satisfaction_level <- suppressWarnings(as.numeric(data$satisfaction_level))
+
+head(data, 10)
+```
+
+---
+
+## Part D — Inspect Structure
+
+```{r}
+str(data)
+dim(data)
+names(data)
+summary(data)
+```
+
+---
+
+## Part E — Basic Descriptive Statistics
+
+```{r}
+mean(data$grade, na.rm = TRUE)
+median(data$study_hours, na.rm = TRUE)
+
+table(data$gender)
+table(data$course)
+```
+
+---
+
+## Part F — Pre-processing Checks
+
+### Missing Values
+
+```{r}
+colSums(is.na(data))
+```
+
+---
+
+### Invalid Values (Before Cleaning)
+
+```{r}
+data[data$age < 16 | data$age > 100, ]
+data[data$grade < 0 | data$grade > 100, ]
+data[data$attendance_rate < 0 | data$attendance_rate > 100, ]
+data[data$study_hours < 0 | data$study_hours > 80, ]
+```
+
+---
+
+## Data Cleaning – Fix Invalid Values
+
+```{r}
+# Replace invalid numeric values with NA
+
+data$age[data$age < 16 | data$age > 100] <- NA
+data$grade[data$grade < 0 | data$grade > 100] <- NA
+data$attendance_rate[data$attendance_rate < 0 | 
+                     data$attendance_rate > 100] <- NA
+data$study_hours[data$study_hours < 0 | 
+                 data$study_hours > 80] <- NA
+```
+
+---
+
+## Clean Gender Categories
+
+```{r}
+data$gender <- tolower(trimws(data$gender))
+data$gender[data$gender == "m"] <- "male"
+data$gender[data$gender == "f"] <- "female"
+
+# Replace unknown values with NA
+data$gender[!data$gender %in% c("male", "female")] <- NA
+
+unique(data$gender)
+```
+
+---
+
+## Clean Course Categories
+
+```{r}
+data$course <- tolower(trimws(data$course))
+data$course[data$course == "ai"] <- "artificial intelligence"
+
+unique(data$course)
+```
+
+---
+
+## Fix Date Format
+
+```{r}
+data$enrol_date <- as.Date(data$enrol_date, format="%Y-%m-%d")
+
+sum(is.na(data$enrol_date))
+```
+
+---
+
+## Remove Rows With Critical Missing Values
+
+```{r}
+data_clean <- data[!is.na(data$grade) & !is.na(data$age), ]
+
+dim(data_clean)
+```
+
+---
+
+## Compare Original vs Cleaned Data
+
+```{r}
+cat("Original rows:", nrow(data), "\n")
+cat("Cleaned rows:", nrow(data_clean))
+```
+
+---
+
+## Save Cleaned Dataset
+
+```{r}
+write.csv(data_clean,
+          "../data/student_registrations_cleaned.csv",
+          row.names = FALSE)
+```
+
+---
+
+## Distribution Plots (After Cleaning)
+
+```{r}
+hist(data_clean$grade,
+     main="Cleaned Distribution of Grades",
+     xlab="Grade")
+
+hist(data_clean$study_hours,
+     main="Cleaned Distribution of Study Hours",
+     xlab="Hours")
+
+barplot(table(data_clean$course),
+        las=2,
+        main="Course Enrolments (Cleaned)")
+
+barplot(table(data_clean$gender),
+        main="Gender Distribution (Cleaned)")
+```
+
+---
+
+## Data Notes (Week 2)
+
+- Missing values identified and handled.
+- Invalid numeric values replaced with NA.
+- Gender and course categories standardised.
+- Invalid dates converted to NA.
+- Rows missing critical values (age, grade) removed.
+- Cleaned dataset saved for further analysis.
+- Dataset is now ready for advanced modelling.
