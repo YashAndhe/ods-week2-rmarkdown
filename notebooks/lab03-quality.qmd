@@ -1,0 +1,73 @@
+---
+title: "Week 3 – Data Quality & Early Risks"
+author: "Yash Andhe"
+format: html
+execute:
+  echo: true
+  warning: false
+  message: false
+---
+
+## Test Chunk
+
+```{r}
+print("Execution is working")
+```
+
+---
+
+## Part C — Load Dataset
+
+```{r}
+data <- read.csv("../data/student_registrations.csv",
+                 stringsAsFactors = FALSE)
+
+# Convert numeric columns safely
+data$age <- suppressWarnings(as.numeric(data$age))
+data$grade <- suppressWarnings(as.numeric(data$grade))
+data$study_hours <- suppressWarnings(as.numeric(data$study_hours))
+data$attendance_rate <- suppressWarnings(as.numeric(data$attendance_rate))
+data$assignments_submitted <- suppressWarnings(as.numeric(data$assignments_submitted))
+data$satisfaction_level <- suppressWarnings(as.numeric(data$satisfaction_level))
+
+head(data, 10)
+```
+
+---
+
+## Part D — Inspect Structure
+
+```{r}
+str(data)
+dim(data)
+names(data)
+summary(data)
+```
+
+---
+
+## Data Quality Checks
+
+```{r}
+# Missing values per column
+colSums(is.na(data))
+
+# Duplicate rows
+sum(duplicated(data))
+
+# Invalid grades (should be 0–100)
+data[data$grade < 0 | data$grade > 100, ]
+
+# Invalid attendance (should be 0–100)
+data[!is.na(data$attendance_rate) & 
+     (data$attendance_rate < 0 | data$attendance_rate > 100), ]
+```
+
+---
+
+## Early Risks
+
+- Missing values may distort analysis if ignored.
+- Incorrect or extreme values could bias averages.
+- Inconsistent categories may misrepresent subgroups.
+- Ethical care is required when handling sensitive fields.
